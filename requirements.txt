@@ -1,0 +1,10 @@
+torch
+numpy
+pandas
+fastapi
+uvicorn
+PyGithub
+requests
+prometheus-client
+python-dotenv
+pydantic
